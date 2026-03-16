@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingBottom="100dp"
+    android:fillViewport="true"
+    tools:context=".PlayaFragment"
+    android:background="@mipmap/playashonduras">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#58000000"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="West Bay Beach"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:textAlignment="center"
+                android:background="#1D36B6"
+                android:padding="12dp" />
+
+            <FrameLayout
+                android:layout_width="300dp"
+                android:layout_height="180dp"
+                android:layout_marginTop="14dp"
+                android:padding="10dp"
+                android:background="@color/white"
+                android:layout_gravity="center">
+
+            <ImageView
+                android:id="@+id/imageView2"
+                android:layout_width="match_parent"
+                android:layout_height="280dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/west_bay" />
+            </FrameLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="24dp"
+                android:padding="16dp"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:background="@android:color/white"
+                android:justificationMode="inter_word"
+                android:text="West Bay ofrece una experiencia que mezcla la tranquilidad con la diversión. \n\nSus aguas turquesas y arenas finas invitan a relajarse bajo el sol, mientras que la barrera de coral cercana es perfecta para practicar esnórquel y buceo." />
+
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="30dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#1D36B6"
+                android:padding="12dp"
+                android:text="Playa de Sandy Bay"
+                android:textAlignment="center"
+                android:textColor="@android:color/white"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <FrameLayout
+                android:layout_width="300dp"
+                android:layout_height="180dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="14dp"
+                android:background="@color/white"
+                android:padding="10dp">
+
+                <ImageView
+                    android:id="@+id/imageView4"
+                    android:layout_width="match_parent"
+                    android:layout_height="300dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/sandy_bay" />
+            </FrameLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="16dp"
+                android:background="@android:color/white"
+                android:justificationMode="inter_word"
+                android:padding="16dp"
+                android:text="Esta playa es ideal para aquellos que desean un ambiente más relajado y menos concurrido, perfecto para disfrutar de un día lleno de paz. \n\nSandy Bay no solo es famosa por su belleza serena, sino también por ser el hogar del Instituto de Ciencias Marinas de Roatán."
+                android:textColor="@color/black"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="30dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Little French Key"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:textAlignment="center"
+                android:background="#1D36B6"
+                android:padding="12dp" />
+
+            <FrameLayout
+                android:layout_width="300dp"
+                android:layout_height="180dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="14dp"
+                android:background="@color/white"
+                android:padding="10dp">
+
+            <ImageView
+                android:id="@+id/imageView5"
+                android:layout_width="match_parent"
+                android:layout_height="300dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/little_french_key" />
+            </FrameLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="32dp"
+                android:padding="16dp"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:background="@android:color/white"
+                android:justificationMode="inter_word"
+                android:text="Este lugar ofrece una experiencia de resort todo incluido, donde puedes disfrutar de actividades acuáticas como kayak y buceo, o simplemente relajarte. \n\nLittle French Key es famoso por su santuario de animales, donde puedes interactuar con diversas especies." />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="8dp"
+    android:background="@color/azulpastel">
+
+    <!-- ID -->
+    <TextView
+        android:id="@+id/identidadP"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ID:"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp"/>
+
+    <!-- Nombre -->
+    <TextView
+        android:id="@+id/nombreP"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nombre"
+        android:layout_marginBottom="4dp"/>
+
+    <!-- Apellido -->
+    <TextView
+        android:id="@+id/apellidoP"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Apellido"
+        android:layout_marginBottom="4dp"/>
+
+
+    <TextView
+        android:id="@+id/fechaP"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Fecha"
+        android:layout_marginBottom="8dp"/>
+</LinearLayout>

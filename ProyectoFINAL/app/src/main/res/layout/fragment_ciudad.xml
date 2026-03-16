@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingBottom="100dp"
+    android:fillViewport="true"
+    tools:context=".CiudadFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#58000000"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#1D36B6"
+                android:padding="12dp"
+                android:text="Tegucigalpa"
+                android:textAlignment="center"
+                android:textColor="@android:color/white"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <FrameLayout
+                android:layout_width="300dp"
+                android:layout_height="180dp"
+                android:layout_marginTop="14dp"
+                android:padding="10dp"
+                android:background="@color/white"
+                android:layout_gravity="center">
+
+                <ImageView
+                    android:id="@+id/imageView2"
+                    android:layout_width="300dp"
+                    android:layout_height="180dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/tegus"/>
+            </FrameLayout>
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="20dp"
+                android:padding="16dp"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:background="@android:color/white"
+                android:justificationMode="inter_word"
+                android:text="La capital de Honduras es un centro vibrante y lleno de historia. Puedes visitar el casco antiguo de la ciudad, con su arquitectura colonial española, así como el Museo Nacional de Antropología e Historia para aprender sobre la cultura hondureña." />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Copán"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:textAlignment="center"
+                android:background="#1D36B6"
+                android:padding="12dp" />
+
+            <FrameLayout
+                android:layout_width="300dp"
+                android:layout_height="180dp"
+                android:layout_marginTop="14dp"
+                android:padding="8dp"
+                android:background="@color/white"
+                android:layout_gravity="center">
+
+                <ImageView
+                    android:id="@+id/imageView4"
+                    android:layout_width="300dp"
+                    android:layout_height="180dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/copan" />
+
+            </FrameLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="16dp"
+                android:padding="16dp"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:background="@android:color/white"
+                android:justificationMode="inter_word"
+                android:text="Conocido por ser uno de los principales yacimientos arqueológicos de la civilización maya, Copán es un lugar perfecto para los amantes de la historia. \n\nAquí podrás explorar las impresionantes ruinas de templos y pirámides, así como admirar las famosas estelas mayas talladas." />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="30dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Puerto Cortés"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:textAlignment="center"
+                android:background="#1D36B6"
+                android:padding="12dp" />
+
+            <FrameLayout
+                android:layout_width="300dp"
+                android:layout_height="180dp"
+                android:layout_marginTop="14dp"
+                android:padding="8dp"
+                android:background="@android:color/white"
+                android:layout_gravity="center">
+
+                <ImageView
+                    android:id="@+id/imageView5"
+                    android:layout_width="300dp"
+                    android:layout_height="180dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/puerto_cortes" />
+
+            </FrameLayout>
+
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="32dp"
+                android:padding="16dp"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:background="@android:color/white"
+                android:justificationMode="inter_word"
+                android:text="Esta ciudad costera es conocida por ser el principal puerto marítimo de Honduras. \n\nAquí puedes disfrutar de playas hermosas, practicar deportes acuáticos y explorar el cercano Parque Nacional Punta Sal." />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

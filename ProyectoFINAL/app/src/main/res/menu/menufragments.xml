@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/fr1"
+        android:title="Ciudad"
+        android:icon="@drawable/avion"
+
+        />
+
+    <item
+        android:id="@+id/fr2"
+        android:title="Playa"
+        android:icon="@drawable/avion"
+        />
+    <item
+        android:id="@+id/fr3"
+        android:title="Rural"
+        android:icon="@drawable/avion"
+        />
+
+
+
+</menu>

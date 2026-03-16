@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Reserva">
+
+    <EditText
+        android:id="@+id/txtIdentidad"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="ID"
+        android:layout_marginTop="50dp"
+        />
+
+    <EditText
+        android:id="@+id/txtNombre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nombre"
+        android:layout_marginTop="100dp"/>
+
+    <EditText
+        android:id="@+id/txtApellido"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Apellido"
+        android:layout_marginTop="150dp"/>
+
+
+    <CalendarView
+        android:id="@+id/clfecha"
+        android:layout_width="wrap_content"
+        android:layout_height="317dp"
+        android:layout_marginLeft="25dp"
+        android:layout_marginTop="250dp"
+        />
+
+    <Button
+        android:id="@+id/btnAgregar"
+        android:layout_width="118dp"
+        android:layout_height="62dp"
+        android:layout_marginLeft="150dp"
+        android:layout_marginTop="600dp"
+        android:backgroundTint="@color/cafeootro"
+        android:text="Añadir" />
+
+
+
+
+</FrameLayout>

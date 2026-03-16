@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingBottom="100dp"
+    android:fillViewport="true"
+    tools:context=".RuralFragment"
+    android:background="@mipmap/rural">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#58000000"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Valle"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:textAlignment="center"
+                android:background="#1D36B6"
+                android:padding="12dp" />
+
+
+            <FrameLayout
+                android:layout_width="300dp"
+                android:layout_height="180dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="14dp"
+                android:background="@color/white"
+                android:padding="10dp">
+
+
+                <ImageView
+                    android:id="@+id/imageView2"
+                    android:layout_width="match_parent"
+                    android:layout_height="280dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/valle" />
+
+
+            </FrameLayout>
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="24dp"
+                android:padding="16dp"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:background="@android:color/white"
+                android:justificationMode="inter_word"
+                android:text="La zona sur del país también cuenta con atractivos turísticos para aquellos visitantes que prefieren sitios con climas más cálidos y, sobre todo, lugares para disfrutar del mar. \n\nPara una experiencia colonial, en el departamento de Valle está el municipio de Langue, conocido por su infraestructura arquitectónica y por la creación de artesanías de barro. \n\nAdemás, desde Valle se puede acceder hasta la isla de Amapala, un sitio con una vasta historia que se ha convertido en todo un ícono en la zona sur de la nación cinco estrellas." />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="30dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Ocotepeque"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:textAlignment="center"
+                android:background="#1D36B6"
+                android:padding="12dp" />
+
+            <FrameLayout
+                android:layout_width="300dp"
+                android:layout_height="180dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="14dp"
+                android:background="@color/white"
+                android:padding="10dp">
+
+                <ImageView
+                    android:id="@+id/imageView4"
+                    android:layout_width="match_parent"
+                    android:layout_height="300dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/ocotepeque" />
+
+            </FrameLayout>
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="16dp"
+                android:padding="16dp"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:background="@android:color/white"
+                android:justificationMode="inter_word"
+                android:text="Ocotepeque se caracteriza por estar situado entre las dos fronteras de los países hermanos Guatemala y El Salvador, y también propone aventuras inolvidables. \n\nUno de los bastiones de la identidad hondureña es la ciudad de Antigua Ocotepeque, que fue declarada como patrimonio de la humanidad. \n\nDentro de los rincones del departamento está el Cerro el Pital, lugar donde se puede divisar las fronteras del trifinio centroamericano. Aquí convergen los territorios de Honduras, El Salvador y Guatemala." />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="30dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Catacamas, Olancho"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:textAlignment="center"
+                android:background="#1D36B6"
+                android:padding="12dp" />
+
+            <FrameLayout
+                android:layout_width="300dp"
+                android:layout_height="180dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="14dp"
+                android:background="@color/white"
+                android:padding="10dp">
+
+                <ImageView
+                    android:id="@+id/imageView5"
+                    android:layout_width="match_parent"
+                    android:layout_height="300dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/catacamas" />
+
+            </FrameLayout>
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="32dp"
+                android:padding="16dp"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:background="@android:color/white"
+                android:justificationMode="inter_word"
+                android:text="El municipio de Catacamas cuenta con sitios naturales propicios para realizar una expedición con toda la familia. \n\nEn el costado norte del municipio más grande de Honduras está la Montaña Piedra Blanca, que tiene quetzales y diversidad de especies silvestres botánicas. \n\nAdemás, están las famosas Cuevas de Talgua, donde se encuentran singulares calaveras luminosas, las cuales son restos de indígenas Pech que datan de hace mas de 3 mil años. " />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
